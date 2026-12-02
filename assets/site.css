@@ -95,9 +95,11 @@ p + p { margin-top: 1rem; }
 .page-intro { max-width: 850px; padding-bottom: 42px; }
 .page-intro h1 { font-size: clamp(2.7rem, 5.2vw, 4.7rem); }
 .support-layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 70px; align-items: start; padding-top: 24px; }
-.on-page { position: sticky; top: 116px; border-left: 1px solid var(--line); padding-left: 20px; display: grid; gap: 12px; }
+.on-page { position: sticky; top: 116px; max-height: calc(100dvh - 140px); overflow-y: auto; scrollbar-width: thin; border-left: 1px solid var(--line); padding-left: 20px; display: grid; gap: 12px; }
 .on-page .eyebrow { margin-bottom: 6px; }
 .on-page a { text-decoration: none; color: var(--muted); font-size: .87rem; }
+.on-page a:hover { text-decoration: underline; }
+.on-page a[aria-current="location"] { color: var(--purple); }
 .support-content { max-width: 760px; }
 .content-section + .content-section { margin-top: 62px; padding-top: 48px; border-top: 1px solid var(--line); }
 .content-section h2 { font-size: 1.95rem; margin-bottom: 24px; }
@@ -164,7 +166,7 @@ details p { padding-top: 14px; font-size: .95rem; }
   .development-detail { padding: 25px 0 0; border-left: 0; border-top: 1px solid #514963; }
   .footer-row { flex-direction: column; gap: 15px; }
   .support-layout, .policy-layout { display: block; padding-top: 15px; }
-  .on-page { position: static; border-left: 0; border-bottom: 1px solid var(--line); padding: 0 0 24px; margin-bottom: 38px; display: flex; flex-wrap: wrap; gap: 10px 18px; }
+  .on-page { position: static; max-height: none; overflow-y: visible; border-left: 0; border-bottom: 1px solid var(--line); padding: 0 0 24px; margin-bottom: 38px; display: flex; flex-wrap: wrap; gap: 10px 18px; }
   .on-page .eyebrow { width: 100%; }
   .on-page a { font-size: .82rem; }
   .content-section h2 { font-size: 1.75rem; }
