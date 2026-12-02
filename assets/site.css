@@ -101,6 +101,7 @@ p + p { margin-top: 1rem; }
 .on-page a:hover { text-decoration: underline; }
 .on-page a[aria-current="location"] { color: var(--purple); }
 .support-content { max-width: 760px; }
+.support-content, .policy { padding-bottom: var(--section-end-space, 0px); }
 .content-section + .content-section { margin-top: 62px; padding-top: 48px; border-top: 1px solid var(--line); }
 .content-section h2 { font-size: 1.95rem; margin-bottom: 24px; }
 .content-section p { color: var(--muted); }
@@ -180,6 +181,7 @@ details p { padding-top: 14px; font-size: .95rem; }
   .site-header, .draft-banner, .site-footer, .on-page { display: none; }
   .container { width: 100%; }
   .policy-layout { display: block; }
+  .support-content, .policy { padding-bottom: 0; }
   .policy p, .policy ul, .policy ol, .policy strong { color: black; }
   a { color: black; }
 }

@@ -11,6 +11,24 @@
   let frame = 0;
   let requested = null;
   let releaseTimer = 0;
+  const content = entries[entries.length - 1].section.closest(".policy, .support-content");
+
+  function readingOffset() {
+    return parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 104;
+  }
+
+  function refreshLayout() {
+    if (content) {
+      const padding = parseFloat(getComputedStyle(content).paddingBottom) || 0;
+      const end = document.body.getBoundingClientRect().bottom + scrollY - padding;
+      const lastTop = entries[entries.length - 1].section.getBoundingClientRect().top + scrollY;
+      // Give short final sections enough room to reach the same reading line
+      // as earlier sections, instead of jumping straight to the last link.
+      const space = Math.max(0, Math.ceil(lastTop - readingOffset() - (end - innerHeight)));
+      content.style.setProperty("--section-end-space", space + "px");
+    }
+    schedule();
+  }
 
   function select(entry) {
     for (const item of entries) {
@@ -29,7 +47,7 @@
 
   function update() {
     frame = 0;
-    const offset = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 104;
+    const offset = readingOffset();
     const maximum = Math.max(0, document.documentElement.scrollHeight - innerHeight);
     if (requested) {
       const destination = Math.min(maximum, Math.max(0,
@@ -43,7 +61,6 @@
       if (entry.section.getBoundingClientRect().top <= offset + 2) current = entry;
       else break;
     }
-    if (scrollY > 0 && scrollY >= maximum - 2) current = entries[entries.length - 1];
     select(current);
   }
 
@@ -78,9 +95,9 @@
     else manualScroll();
   });
   addEventListener("scroll", schedule, { passive: true });
-  addEventListener("resize", schedule);
-  addEventListener("pageshow", schedule);
-  addEventListener("load", schedule);
+  addEventListener("resize", refreshLayout);
+  addEventListener("pageshow", refreshLayout);
+  addEventListener("load", refreshLayout);
   addEventListener("wheel", manualScroll, { passive: true });
   addEventListener("touchstart", manualScroll, { passive: true });
   addEventListener("pointerdown", event => {
@@ -92,7 +109,8 @@
     }
   });
   // FAQ expansion changes section positions even when the page does not scroll.
-  document.addEventListener("toggle", schedule, true);
+  document.addEventListener("toggle", refreshLayout, true);
+  refreshLayout();
   const initial = entries.find(item => item.link.hash === location.hash);
   if (initial) follow(initial);
   else schedule();
