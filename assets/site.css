@@ -185,3 +185,104 @@ details p { padding-top: 14px; font-size: .95rem; }
   .policy p, .policy ul, .policy ol, .policy strong { color: black; }
   a { color: black; }
 }
+
+/* Beta applications use the site's existing palette and stay scoped to this page. */
+.beta-intro { max-width: 930px; padding-bottom: 44px; }
+.beta-intro h1 { font-size: clamp(2.7rem, 5.2vw, 4.7rem); }
+.beta-intro .lead { max-width: 670px; }
+.beta-intro button, .beta-form button { font-family: inherit; cursor: pointer; }
+.beta-intro button:focus-visible, .beta-form button:focus-visible,
+.beta-form input:focus-visible, .beta-form select:focus-visible,
+.beta-form textarea:focus-visible, .beta-success:focus-visible,
+.beta-form-status:focus-visible, .beta-form-heading h2:focus-visible {
+  outline: 3px solid var(--focus); outline-offset: 4px;
+}
+.beta-intro [hidden], .beta-application[hidden], .beta-application [hidden] { display: none !important; }
+.beta-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.beta-notice { margin-top: 24px; padding: 18px; border: 1px solid #51496c; border-radius: 12px; color: #d8c8f7; background: #251e36; }
+.beta-overview { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.beta-overview-card { padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, #161e31, #101522); }
+.beta-card-number { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; margin-bottom: 24px; border-radius: 10px; background: #2b2748; color: #ccb4ff; font-size: .75rem; font-weight: 700; }
+.beta-overview-card h2 { font-size: 1.15rem; letter-spacing: -.02em; }
+.beta-overview-card p { margin-top: 14px; color: var(--muted); font-size: .9rem; }
+.beta-expectations .section-heading { max-width: 780px; }
+.beta-expectation-list { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 44px; padding: 0; margin: 0; counter-reset: beta-expectation; }
+.beta-expectation-list li { counter-increment: beta-expectation; position: relative; padding-left: 36px; }
+.beta-expectation-list li::before { content: counter(beta-expectation, decimal-leading-zero); position: absolute; left: 0; top: 0; color: var(--purple); font-size: .75rem; font-weight: 750; }
+.beta-expectation-list h3 { font-size: 1.05rem; }
+.beta-expectation-list p { margin-top: 10px; color: var(--muted); font-size: .91rem; }
+.beta-terms-note { margin-top: 36px; padding: 25px 28px; border-left: 3px solid #8b76bd; border-radius: 0 14px 14px 0; background: #171b2b; max-width: 930px; }
+.beta-terms-note h3 { font-size: 1.06rem; }
+.beta-terms-note p { margin-top: 12px; color: var(--muted); font-size: .88rem; }
+.beta-application { border-top: 1px solid var(--line); padding-top: 54px; max-width: 960px; }
+.beta-form-heading { max-width: 760px; margin-bottom: 30px; }
+.beta-form-heading h2 { font-size: clamp(2rem, 4vw, 3rem); }
+.beta-form-heading > p:last-child { color: var(--muted); margin-top: 16px; font-size: .91rem; }
+.beta-form { padding: 32px; border: 1px solid #3c4263; border-radius: var(--radius); background: linear-gradient(145deg, #151e31, #141725); }
+.beta-fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
+.beta-fieldset + .beta-fieldset { margin-top: 34px; padding-top: 30px; border-top: 1px solid var(--line); }
+.beta-fieldset > legend { float: left; display: flex; align-items: center; gap: 12px; width: 100%; margin-bottom: 18px; padding: 0; font-size: 1.22rem; font-weight: 700; letter-spacing: -.02em; }
+.beta-fieldset > legend + * { clear: both; }
+.beta-step-number { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; flex: 0 0 30px; border: 1px solid #645582; border-radius: 50%; color: #d3bfff; font-size: .8rem; }
+.beta-field-help { margin: 8px 0 0; color: var(--muted); font-size: .81rem; line-height: 1.6; }
+.beta-age-step > .beta-field-help { max-width: 700px; margin-top: 0; }
+.beta-age-row { display: flex; align-items: end; gap: 16px; max-width: 540px; margin-top: 20px; }
+.beta-age-row > .beta-field { flex: 1; min-width: 0; }
+.beta-age-row .button { min-height: 49px; flex: 0 0 auto; }
+.beta-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 24px; }
+.beta-field { min-width: 0; }
+.beta-field-wide { grid-column: 1 / -1; }
+.beta-field > label { display: block; margin-bottom: 8px; font-size: .88rem; font-weight: 650; color: #e5eafa; }
+.beta-optional { color: var(--muted); font-weight: 400; font-size: .8rem; }
+.beta-field input, .beta-field select, .beta-field textarea { width: 100%; min-width: 0; min-height: 49px; padding: 11px 13px; border: 1px solid #45516b; border-radius: 9px; background: #0c1220; color: var(--text); font-family: inherit; font-size: .93rem; line-height: 1.5; }
+.beta-field input::placeholder, .beta-field textarea::placeholder { color: #8b99b6; opacity: 1; }
+.beta-field textarea { min-height: 130px; resize: vertical; }
+.beta-field select { padding-right: 28px; }
+.beta-field input[aria-invalid="true"], .beta-field select[aria-invalid="true"], .beta-field textarea[aria-invalid="true"] { border-color: #ffb2b9; }
+.beta-field-error { color: #ffbec4; font-size: .86rem; margin-top: 13px; }
+.beta-field-error:empty, .beta-form-status:empty { display: none; }
+.beta-choice-group { min-width: 0; padding: 0; margin: 28px 0; border: 0; }
+.beta-choice-group legend { max-width: 100%; padding: 0; color: #e5eafa; font-size: .9rem; font-weight: 650; }
+.beta-radio-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 13px; }
+.beta-radio { position: relative; display: flex; align-items: center; gap: 10px; min-height: 47px; min-width: 117px; padding: 10px 17px; border: 1px solid #45516b; border-radius: 24px; background: #0d1424; cursor: pointer; font-size: .9rem; font-weight: 600; }
+.beta-radio:has(input:checked) { border-color: var(--purple); background: #29213f; color: #ede3ff; }
+.beta-radio input { width: 17px; height: 17px; margin: 0; accent-color: #b894ff; }
+.beta-consent { padding-top: 25px; border-top: 1px solid var(--line); }
+.beta-checkbox { display: flex; align-items: start; gap: 12px; cursor: pointer; font-size: .88rem; line-height: 1.7; }
+.beta-checkbox > input { width: 18px; height: 18px; flex: 0 0 18px; margin: 4px 0 0; accent-color: #b894ff; }
+.beta-consent > .beta-field-help { margin: 15px 0 0 30px; }
+.beta-submit { margin-top: 25px; min-width: 200px; }
+.beta-form button:disabled { cursor: not-allowed; opacity: .5; }
+.beta-form-status { margin-top: 24px; padding: 16px 18px; border: 1px solid #61517c; border-radius: 10px; background: #211c31; color: #e0d1fa; font-size: .9rem; overflow-wrap: anywhere; }
+.beta-form-status.is-error { border-color: #915763; color: #ffd0d5; }
+.beta-honeypot { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); pointer-events: none; }
+.beta-form .actions .beta-submit { margin-top: 0; }
+.beta-home-invite .button { margin-top: 22px; }
+.beta-success { padding: 38px; border: 1px solid #426f77; border-radius: var(--radius); background: linear-gradient(145deg, #142b36, #161d30); max-width: 780px; }
+.beta-success-mark { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: 25px; border-radius: 50%; background: #244b4d; color: #b8f0e0; font-size: 1.3rem; }
+.beta-success h3 { font-size: 1.9rem; letter-spacing: -.04em; }
+.beta-success > p:not(.eyebrow) { margin-top: 18px; color: #c1d2df; }
+@media (max-width: 1000px) {
+  .beta-overview { gap: 14px; }
+  .beta-overview-card { padding: 23px; }
+}
+@media (max-width: 680px) {
+  .beta-intro { padding-bottom: 32px; }
+  .beta-intro h1 { font-size: clamp(2.55rem, 11vw, 3.5rem); }
+  .beta-overview, .beta-expectation-list, .beta-form-grid { grid-template-columns: 1fr; }
+  .beta-overview-card { padding: 24px; }
+  .beta-card-number { margin-bottom: 18px; }
+  .beta-expectation-list { gap: 26px; }
+  .beta-terms-note { padding: 22px; }
+  .beta-application { padding-top: 38px; }
+  .beta-form { padding: 24px 20px; }
+  .beta-fieldset > legend { font-size: 1.1rem; gap: 10px; }
+  .beta-age-row { display: grid; gap: 14px; }
+  .beta-form-grid { gap: 22px; }
+  .beta-field input, .beta-field select, .beta-field textarea { font-size: 1rem; }
+  .beta-radio { min-width: 110px; }
+  .beta-consent > .beta-field-help { margin-left: 0; }
+  .beta-submit { width: 100%; }
+  .beta-success { padding: 28px 23px; }
+  .beta-success h3 { font-size: 1.65rem; }
+}
