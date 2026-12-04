@@ -1,7 +1,7 @@
 /* Beta applications: local age check, explicit age-only payload, no browser storage. */
 (() => {
   "use strict";
-  const ACTION = "https://formsubmit.co/ajax/aonemanproductionstudio.support+betatestrequest@gmail.com";
+  const ACTION = "https://formsubmit.co/ajax/c894b7248d831d0c9b9e10bf133cba89";
   const PUBLIC_PAGE = "https://zackcubed.github.io/pocketwave-vr/beta/";
   const MIN_AGE = 18;
   const MAX_AGE = 120;
