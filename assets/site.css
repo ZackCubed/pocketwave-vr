@@ -75,6 +75,19 @@ p + p { margin-top: 1rem; }
 .gallery-card figcaption { padding: 23px 25px; display: grid; gap: 7px; }
 .gallery-card figcaption strong { font-size: 1.04rem; }
 .gallery-card figcaption span { color: var(--muted); font-size: .88rem; }
+#first-launch {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr));
+  align-items: center;
+}
+#first-launch > a { padding: 20px; }
+/* Show the entire 720 × 960 native window centered in its 2560 × 1440 store canvas. */
+.welcome-viewport { position: relative; display: block; width: min(100%, 270px); aspect-ratio: 3 / 4; overflow: hidden; }
+.welcome-viewport img {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 355.555556%; max-width: none; max-height: none; height: auto;
+}
 .fine-print { margin-top: 18px; color: #96a2bc; font-size: .76rem; }
 .development-card { padding: 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 58px; border: 1px solid #414062; border-radius: 26px; background: linear-gradient(115deg, #182744, #201a34); }
 .development-card p { margin-top: 20px; color: #c0c9de; }
