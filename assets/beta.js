@@ -34,6 +34,14 @@
         && today.getDate() < day)) age--;
     return age >= 0 && age <= MAX_AGE ? age : null;
   }
+  function detectPhoneOS(userAgent) {
+    if (typeof userAgent !== "string") return null;
+    const ios = userAgent.match(/\b(?:iPhone|iPad|iPod)\b[^)]*\bOS (\d+(?:_\d+){0,2})\b/i);
+    if (ios) return { platform: "iPhone", version: `iOS ${ios[1].replaceAll("_", ".")}` };
+    const android = userAgent.match(/\bAndroid (\d+(?:\.\d+){0,2})\b/i);
+    if (android) return { platform: "Android", version: `Android ${android[1]}` };
+    return null;
+  }
   function clean(values, field, maximum, required = true) {
     const raw = values[field];
     if (raw !== undefined && typeof raw !== "string")
@@ -73,7 +81,10 @@
       email,
       meta_quest_username: clean(values, "metaUsername", 100),
       phone_platform: answers.phonePlatform,
-      phone_model: clean(values, "phoneModel", 120, false),
+      phone_model: clean(values, "phoneModel", 120),
+      phone_os_version: clean(values, "phoneOS", 120),
+      phone_os_version_source: values.phoneOSDetected === true
+        ? "Detected from applicant browser" : "Entered by applicant",
       quest_hardware: answers.questHardware,
       quest_os_version: clean(values, "questOS", 120),
       optional_debug_follow_up: answers.debugContact,
@@ -89,7 +100,7 @@
       && !Array.isArray(data) && (data.success === true || data.success === "true");
   }
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { ageOnDate, buildApplication, serviceAccepted, ValidationError, ACTION };
+    module.exports = { ageOnDate, buildApplication, detectPhoneOS, serviceAccepted, ValidationError, ACTION };
   }
   if (typeof document === "undefined") return;
   const form = document.getElementById("beta-form");
@@ -110,6 +121,25 @@
   let eligible = false;
   let sending = false;
   birthday.max = isoDate(new Date());
+  const phoneOS = byId("phone-os");
+  const phoneOSHelp = byId("phone-os-help");
+  let phoneOSDetected = false;
+  function autoDetectPhoneOS() {
+    const detected = detectPhoneOS(navigator.userAgent || "");
+    phoneOSDetected = detected !== null;
+    phoneOS.readOnly = phoneOSDetected;
+    if (detected) {
+      phoneOS.value = detected.version;
+      const platform = form.querySelector(
+        `input[name="phonePlatform"][value="${detected.platform}"]`);
+      if (platform) platform.checked = true;
+      phoneOSHelp.textContent = "Detected from this browser and locked. Apply from the phone you will test with so this matches your device.";
+    } else {
+      phoneOS.value = "";
+      phoneOSHelp.textContent = "Use the version shown in your phone settings. If you open this form on your phone, we may detect and fill it automatically.";
+    }
+  }
+  autoDetectPhoneOS();
   if (!enabled) {
     notice.hidden = false;
     notice.textContent = "Applications are not open for submission yet. You can review the questions and expectations here; no information will be sent.";
@@ -153,7 +183,7 @@
   });
   const clear = byId("beta-clear");
   if (clear) clear.addEventListener("click", () => {
-    form.reset(); showFields(false); ageError.textContent = ""; setStatus("");
+    form.reset(); autoDetectPhoneOS(); showFields(false); ageError.textContent = ""; setStatus("");
     birthday.removeAttribute("aria-invalid"); birthday.focus();
   });
   form.addEventListener("submit", async event => {
@@ -166,11 +196,12 @@
     if (!ageCheck(false) || !form.reportValidity()) return;
     const values = {};
     for (const name of ["firstName", "lastName", "email", "metaUsername", "phonePlatform",
-      "phoneModel", "questHardware", "questOS", "debugContact", "usageFrequency",
+      "phoneModel", "phoneOS", "questHardware", "questOS", "debugContact", "usageFrequency",
       "sessionLength", "featureIdeas"]) {
       const control = form.elements.namedItem(name);
       values[name] = control ? control.value : "";
     }
+    values.phoneOSDetected = phoneOSDetected;
     values.agreement = byId("beta-agreement").checked;
     values.honeypot = byId("company-site").value;
     let payload;

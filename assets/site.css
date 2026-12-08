@@ -249,6 +249,7 @@ details p { padding-top: 14px; font-size: .95rem; }
 .beta-optional { color: var(--muted); font-weight: 400; font-size: .8rem; }
 .beta-field input, .beta-field select, .beta-field textarea { width: 100%; min-width: 0; min-height: 49px; padding: 11px 13px; border: 1px solid #45516b; border-radius: 9px; background: #0c1220; color: var(--text); font-family: inherit; font-size: .93rem; line-height: 1.5; }
 .beta-field input::placeholder, .beta-field textarea::placeholder { color: #8b99b6; opacity: 1; }
+.beta-field input[readonly] { background: #1a2030; color: #aeb9cf; cursor: not-allowed; }
 .beta-field textarea { min-height: 130px; resize: vertical; }
 .beta-field select { padding-right: 28px; }
 .beta-field input[aria-invalid="true"], .beta-field select[aria-invalid="true"], .beta-field textarea[aria-invalid="true"] { border-color: #ffb2b9; }

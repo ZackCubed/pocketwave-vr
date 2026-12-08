@@ -137,8 +137,13 @@
 
       <div class="beta-form-grid">
         <div class="beta-field">
-          <label for="phone-model">Phone model <span class="beta-optional">(optional)</span></label>
-          <input id="phone-model" name="phoneModel" autocomplete="off" maxlength="120" placeholder="For example, iPhone 16 or Pixel 9">
+          <label for="phone-model">Phone model <span aria-hidden="true">*</span></label>
+          <input id="phone-model" name="phoneModel" autocomplete="off" maxlength="120" required placeholder="For example, iPhone 16 or Pixel 9">
+        </div>
+        <div class="beta-field">
+          <label for="phone-os">Phone OS version <span aria-hidden="true">*</span></label>
+          <input id="phone-os" name="phoneOS" autocomplete="off" maxlength="120" required placeholder="For example, iOS 18.5 or Android 15" aria-describedby="phone-os-help">
+          <p class="beta-field-help" id="phone-os-help">Use the version shown in your phone settings. If you open this form on your phone, we may detect and fill it automatically.</p>
         </div>
         <div class="beta-field">
           <label for="quest-hardware">Quest hardware <span aria-hidden="true">*</span></label>
