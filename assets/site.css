@@ -59,6 +59,10 @@ p + p { margin-top: 1rem; }
 .status-dot { width: 6px; height: 6px; flex: 0 0 6px; border-radius: 100%; background: #87d6c1; }
 .hero-preview img { width: 100%; }
 .hero-preview figcaption { padding: 11px 16px; color: #9ca8c3; font-size: .67rem; text-align: center; }
+.demo-section { border-top: 1px solid var(--line); }
+.demo-video { overflow: hidden; border: 1px solid #394565; border-radius: var(--radius); background: #141827; box-shadow: 0 35px 90px #0007, 0 0 80px #5874d71c; }
+.demo-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #090c15; }
+.demo-video figcaption { padding: 11px 16px; color: #9ca8c3; font-size: .67rem; text-align: center; }
 .section-heading { max-width: 720px; margin-bottom: 34px; }
 .section-heading > p:last-child { color: var(--muted); margin-top: 20px; }
 .feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
