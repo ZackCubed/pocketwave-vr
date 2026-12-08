@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://zackcubed.github.io/pocketwave-vr/sitemap.xml
