@@ -14,5 +14,4 @@ beta invitations**. iPhone users are welcome to apply too.
 - Support: https://zackcubed.github.io/pocketwave-vr/support/
 - Privacy: https://zackcubed.github.io/pocketwave-vr/privacy/
 
-Note: iPhone calling currently relies on CarPlay; Quest does not currently
-provide a supported native call-only route.
+PocketWave VR Early Access is for reading and replying to phone texts in Quest, with optional iPhone media previews. Calling is unavailable in this release; native calling is a future goal only if a supported, licensed platform route becomes available, with no guarantee.

@@ -14,7 +14,7 @@
   <meta property="og:description" content="Setup, connection help, and current limitations for PocketWave VR.">
   <meta property="og:url" content="https://zackcubed.github.io/pocketwave-vr/support/">
   <meta property="og:image" content="https://zackcubed.github.io/pocketwave-vr/assets/pocketwave-preview.png">
-  <meta property="og:image:alt" content="PocketWave VR logo — calls and texts in VR">
+  <meta property="og:image:alt" content="PocketWave VR logo — texts and media previews in VR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://zackcubed.github.io/pocketwave-vr/assets/pocketwave-preview.png">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -46,7 +46,7 @@
     <section id="getting-started" class="content-section">
       <h2>Getting started</h2>
       <ol class="setup-steps">
-        <li><div><h3>Pair your devices</h3><p>Pair the iPhone in your Quest's Bluetooth settings. Keep both devices on the same Wi-Fi network for the current calling prototype.</p></div></li>
+        <li><div><h3>Pair your devices</h3><p>Pair the iPhone in your Quest's Bluetooth settings.</p></div></li>
         <li><div><h3>Allow sharing</h3><p>On iPhone, open Settings → Bluetooth → the information button beside your Quest. Enable message notifications. Approve contact sharing if you choose to sync contacts.</p></div></li>
         <li><div><h3>Connect PocketWave</h3><p>Select your paired iPhone in PocketWave and choose Connect. After the initial pairing and sharing approvals, the iPhone can stay locked.</p></div></li>
         <li><div><h3>Open a conversation</h3><p>Select a chat in Text to read the available messages or compose a reply. Contacts can be synced from the profile menu.</p></div></li>
@@ -69,10 +69,6 @@
         <p>PocketWave can show messages and previews that the iPhone exposes during the Bluetooth connection, plus retained messages already saved on Quest. The iPhone does not currently supply its complete Messages archive through this prototype.</p>
       </details>
       <details>
-        <summary>iPhone music or Siri plays in Quest</summary>
-        <p>The working calling path currently uses CarPlay, which can also route non-call phone audio to Quest. After ending a call, use Call → Disconnect audio to return that audio to the iPhone. Messaging can remain connected.</p>
-      </details>
-      <details>
         <summary>How do I remove saved app data?</summary>
         <p>Disconnecting keeps previously saved history. The current prototype does not have an in-app erase-history control. Use the headset's available app-data removal controls, or uninstall PocketWave, to remove its local app data.</p>
       </details>
@@ -82,8 +78,8 @@
       <h2>Current limitations</h2>
       <ul class="plain-list">
         <li><strong>Intended audience:</strong> teens and adults aged 13 and older.</li>
-        <li><strong>Calling (iPhone):</strong> two-way call audio currently depends on CarPlay; Quest does not currently provide a supported native Bluetooth call-only route for PocketWave. Android support still needs verification and may differ.</li>
-        <li><strong>Phone audio:</strong> CarPlay may route music, Siri, and notifications as well as calls. Selective call-only audio remains a development goal.</li>
+        <li><strong>Calling:</strong> unavailable in the Early Access release. Native calling is a future goal only if a supported, licensed platform route becomes available, with no guarantee. Android support still needs verification and may differ.</li>
+        <li><strong>Unofficial call alternative:</strong> PocketWave does not provide an unofficial calling workaround. If you need to take a call while in VR, use a separate licensed Bluetooth headset paired to your phone; call audio will not go through PocketWave.</li>
         <li><strong>Message history:</strong> available messages depend on the iPhone's Bluetooth interface; complete archive import is not supported.</li>
         <li><strong>Attachments</strong> — GIF previews now play in the picker as you browse. Portrait and landscape images fit inside their tiles. You can preview and remove a GIF before sending. PocketWave hides its internal <code>PW-SEND</code> Shortcut commands from conversation previews. With the optional iPhone Shortcut, a sent GIF came into view automatically and kept its place after reopening the chat. A GIF received while the iPhone was locked appeared in the correct conversation. The latest positioning check placed it in order, and it continued animating after switching away and back. Bluetooth alone can supply a label such as “Attachment: 1 Photo.”</li>
         <li><strong>Availability:</strong> PocketWave is a development prototype. This site does not provide a public release, purchase, or download.</li>

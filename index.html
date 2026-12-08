@@ -15,7 +15,7 @@
   <meta property="og:description" content="Phone conversations in your Quest window. Android beta testers especially wanted.">
   <meta property="og:url" content="https://zackcubed.github.io/pocketwave-vr/">
   <meta property="og:image" content="https://zackcubed.github.io/pocketwave-vr/assets/pocketwave-preview.png">
-  <meta property="og:image:alt" content="PocketWave VR logo — calls and texts in VR">
+  <meta property="og:image:alt" content="PocketWave VR logo — texts and media previews in VR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://zackcubed.github.io/pocketwave-vr/assets/pocketwave-preview.png">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
@@ -54,7 +54,7 @@
   <div class="section-heading">
     <p class="eyebrow">Built around the conversation</p>
     <h2>Less reaching.<br>More staying connected.</h2>
-    <p>PocketWave is being developed for Meta Quest 3 with both iOS and Android phones. Testing so far has been on iPhone; Android use still needs to be verified. Its focused Text and Call views bring the essentials into one app.</p>
+    <p>PocketWave is being developed for Meta Quest 3 with both iOS and Android phones. Testing so far has been on iPhone; Android use still needs to be verified. Its focused texting view brings conversations, contacts, notifications, and Quick Reply into one app. PocketWave VR Early Access is for reading and replying to phone texts in Quest, with optional iPhone media previews. Calling is unavailable in this release; native calling is a future goal only if a supported, licensed platform route becomes available, with no guarantee.</p>
   </div>
   <div class="feature-grid">
     <article class="feature-card">
@@ -65,12 +65,12 @@
     <article class="feature-card">
       <span class="feature-number" aria-hidden="true">02</span>
       <h3>Recognize your people</h3>
-      <p>Optional contact sharing puts familiar names beside phone numbers. Recent calls help you find the person you want to reach.</p>
+      <p>Optional contact sharing puts familiar names beside phone numbers. Synced contacts help you start a new conversation without typing a number.</p>
     </article>
     <article class="feature-card">
       <span class="feature-number" aria-hidden="true">03</span>
       <h3>Catch the moment</h3>
-      <p>Background text notifications and a compact reply panel help keep a conversation moving. The calling prototype supports incoming-call controls.</p>
+      <p>Background text notifications and a compact reply panel help keep a conversation moving. Optional iPhone media setup can show photo, GIF, and video previews in notifications and Quick Reply.</p>
     </article>
   </div>
 </section>
@@ -88,10 +88,6 @@
     <figure class="gallery-card">
       <a href="assets/screenshots/gif-draft.png" aria-label="View the compact GIF draft at full size"><img src="assets/screenshots/gif-draft.png" width="2560" height="1440" loading="lazy" alt="A compact PocketWave chat shows the selected Morning wave GIF above an unsent caption and a button to remove the GIF."></a>
       <figcaption><strong>Compose with a GIF</strong><span>Preview your selection, add a caption, or remove the GIF while composing.</span></figcaption>
-    </figure>
-    <figure class="gallery-card">
-      <a href="assets/screenshots/calls.png" aria-label="View the full prototype Call screenshot"><img src="assets/screenshots/calls.png" width="2560" height="1440" loading="lazy" alt="PocketWave prototype Call view with recent calls and a number dialer, using sample contact data."></a>
-      <figcaption><strong>Call</strong><span>A familiar dialer and recent calls. Current audio uses CarPlay.</span></figcaption>
     </figure>
     <figure id="quick-reply" class="gallery-card">
       <a href="assets/screenshots/reply.png" aria-label="View Quick Reply at full size"><img src="assets/screenshots/reply.png" width="2560" height="1440" loading="lazy" alt="A sample notification reply with an editable draft, a Speak button and a Send button."></a>
@@ -112,12 +108,12 @@
     <div>
       <p class="eyebrow">Where things stand</p>
       <h2>A working prototype.<br>A clear next step.</h2>
-      <p>Keyboard messaging, contact sync, background notifications, and CarPlay-based calls have been tested on Quest. After initial pairing and permissions, the iPhone can remain locked.</p>
+      <p>Keyboard messaging, contact sync, background notifications, Quick Reply, and optional iPhone media previews have been tested on Quest. After initial pairing and permissions, the iPhone can remain locked.</p>
     </div>
     <div class="development-detail">
       <h3>Still in development</h3>
       <ul>
-        <li>iPhone calling currently relies on a CarPlay connection; Quest does not currently provide a supported native call-only audio route for PocketWave. Android support still needs verification and may differ.</li>
+        <li>Calling is unavailable in the Early Access release. Native calling is a future goal if Meta, Apple, or Google provides a supported, licensed route; it is not promised. Android support still needs verification and may differ.</li>
         <li>Available message history depends on what the iPhone exposes. A complete phone archive is not provided.</li>
         <li>With the optional iPhone Shortcut, a sent GIF kept its place after reopening the chat. A received GIF appeared in the right order and kept animating when the tester returned to the conversation.</li>
       </ul>
