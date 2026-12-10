@@ -66,6 +66,8 @@
   const birthday = document.getElementById("support-birth-date");
   const ageError = document.getElementById("support-age-error");
   const fields = document.getElementById("support-fields");
+  const emailEl = document.getElementById("support-email");
+  const supportEmail = ["aonemanproductionstudio", "support"].join(".") + "@" + "gmail.com";
   let sending = false;
   birthday.max = new Date().toISOString().slice(0, 10);
   function ageCheck() {
@@ -73,13 +75,17 @@
     const valid = age !== null && age >= 18;
     fields.hidden = !valid;
     fields.disabled = !valid;
+    if (emailEl) {
+      emailEl.hidden = !valid;
+      emailEl.innerHTML = valid ? '<a href="mailto:' + supportEmail + '">' + supportEmail + "</a>" : "";
+    }
     ageError.textContent = valid ? ""
       : age === null ? "Please enter your date of birth."
       : "Support is for adults aged 18 and older. No request has been sent.";
     return valid;
   }
   document.getElementById("support-age-continue").addEventListener("click", ageCheck);
-  birthday.addEventListener("input", () => { fields.hidden = true; fields.disabled = true; ageError.textContent = ""; });
+  birthday.addEventListener("input", () => { fields.hidden = true; fields.disabled = true; if (emailEl) { emailEl.hidden = true; emailEl.innerHTML = ""; } ageError.textContent = ""; });
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
@@ -116,9 +122,10 @@
       form.reset();
       fields.hidden = true;
       fields.disabled = true;
+      if (emailEl) { emailEl.hidden = true; emailEl.innerHTML = ""; }
       status.textContent = "Support request sent. We’ll reply to the email address you entered. Please email back if the issue persists after any troubleshooting we suggest; if we don’t hear back within 72 hours of our reply, we’ll mark the issue resolved.";
     } catch {
-      status.textContent = "The request could not be sent. Please try again, or email aonemanproductionstudio.support@gmail.com directly.";
+      status.textContent = "The request could not be sent. Please try again, or email " + supportEmail + " directly.";
       status.classList.add("is-error");
     } finally {
       sending = false;
