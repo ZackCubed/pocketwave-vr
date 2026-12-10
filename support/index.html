@@ -20,6 +20,7 @@
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/site.css">
   <script src="../assets/section-nav.js" defer></script>
+  <script src="../assets/support.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -104,6 +105,78 @@
     <section id="contact" class="content-section contact-card">
       <p class="eyebrow">Talk to the studio</p>
       <h2>Contact support</h2>
+      <p>Support is for adults aged 18 and older. Use the form below so we have your reply email and device details.</p>
+      <form class="beta-form" id="support-form" method="post" action="https://formsubmit.co/ajax/c894b7248d831d0c9b9e10bf133cba89">
+        <fieldset class="beta-fieldset beta-age-step">
+          <legend><span class="beta-step-number" aria-hidden="true">1</span> Check your eligibility</legend>
+          <p class="beta-field-help">Only adults aged 18 and older can email for support. Your date of birth is used on this page to calculate your age. Only your age is included in the request, not your full birth date.</p>
+          <div class="beta-age-row">
+            <div class="beta-field">
+              <label for="support-birth-date">Date of birth <span aria-hidden="true">*</span></label>
+              <input type="date" id="support-birth-date" required autocomplete="off">
+            </div>
+            <button class="button secondary" id="support-age-continue" type="button">Continue</button>
+          </div>
+          <p class="beta-field-error" id="support-age-error" role="alert"></p>
+        </fieldset>
+        <fieldset class="beta-fieldset" id="support-fields" hidden disabled>
+          <legend><span class="beta-step-number" aria-hidden="true">2</span> Tell us about the issue</legend>
+          <div class="beta-form-grid">
+            <div class="beta-field">
+              <label for="support-category">Category <span aria-hidden="true">*</span></label>
+              <select id="support-category" name="category" required>
+                <option value="">Select a category</option>
+                <option>Support request</option>
+                <option>Beta tester feedback</option>
+              </select>
+            </div>
+            <div class="beta-field">
+              <label for="support-reply-email">Reply email <span aria-hidden="true">*</span></label>
+              <input id="support-reply-email" name="replyEmail" type="email" autocomplete="email" maxlength="254" required>
+              <p class="beta-field-help">We reply to this address.</p>
+            </div>
+            <div class="beta-field">
+              <label for="support-phone-type">Phone type <span aria-hidden="true">*</span></label>
+              <input id="support-phone-type" name="phoneType" maxlength="120" required placeholder="For example, iPhone 16 or Pixel 9">
+            </div>
+            <div class="beta-field">
+              <label for="support-phone-os">Phone OS version <span aria-hidden="true">*</span></label>
+              <input id="support-phone-os" name="phoneOS" maxlength="120" required placeholder="For example, iOS 18.5 or Android 15">
+            </div>
+            <div class="beta-field">
+              <label for="support-headset">HeadSet <span aria-hidden="true">*</span></label>
+              <select id="support-headset" name="headset" required>
+                <option value="">Select your headset</option>
+                <option>Quest Pro</option>
+                <option>Quest 2</option>
+                <option>Quest 3</option>
+                <option>Quest 3S</option>
+                <option>Other / not sure</option>
+              </select>
+            </div>
+            <div class="beta-field">
+              <label for="support-headset-os">Headset OS version <span aria-hidden="true">*</span></label>
+              <input id="support-headset-os" name="headsetOS" maxlength="120" required placeholder="For example, v83">
+            </div>
+            <div class="beta-field">
+              <label for="support-app-version">PocketWave app version <span class="beta-optional">(optional)</span></label>
+              <input id="support-app-version" name="appVersion" maxlength="80">
+            </div>
+            <div class="beta-field beta-field-wide">
+              <label for="support-issue">Reason for emailing <span aria-hidden="true">*</span></label>
+              <textarea id="support-issue" name="issue" maxlength="4000" rows="5" required placeholder="Describe the bug, request, or beta feedback. Please leave out passwords, verification codes, and private message contents."></textarea>
+            </div>
+          </div>
+          <div class="beta-honeypot" aria-hidden="true">
+            <label for="support-company-site">Leave this field empty</label>
+            <input id="support-company-site" name="_honey" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="actions">
+            <button class="button primary beta-submit" id="support-submit" type="submit">Send support request <span aria-hidden="true">↗</span></button>
+          </div>
+        </fieldset>
+        <p class="beta-form-status" id="support-form-status" role="status" aria-live="polite"></p>
+      </form>
       <p class="contact-address"><a href="mailto:aonemanproductionstudio.support@gmail.com">aonemanproductionstudio.support<wbr>@gmail.com</a></p>
       <p>On your headset, open <strong>Profile → Contact us</strong>. Choose a topic, describe the problem using the options, and select <strong>Review email</strong>. You can include recent activity or select a diagnostic file. PocketWave extracts recognized events and failure reasons on your headset. You can read exactly what it will share before opening your email app.</p>
       <p>If you use <strong>Support site</strong>, choose <strong>Text</strong> to send yourself this link through connected messaging, or <strong>Browser</strong> to open this page on Quest.</p>
