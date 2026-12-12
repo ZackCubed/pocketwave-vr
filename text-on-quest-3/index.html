@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Quest phone notifications were discontinued in v60. Here is how to read and reply to phone texts in Quest 3: passthrough, Meta's own apps, and Bluetooth texting apps explained plainly.">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#090c15">
+  <title>How to text on Quest 3 · PocketWave VR</title>
+  <link rel="canonical" href="https://zackcubed.github.io/pocketwave-vr/text-on-quest-3/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="PocketWave VR">
+  <meta property="og:title" content="How to text on Quest 3 · PocketWave VR">
+  <meta property="og:description" content="Quest phone notifications were discontinued in v60. The real options for reading and replying to phone texts in Quest 3, explained plainly.">
+  <meta property="og:url" content="https://zackcubed.github.io/pocketwave-vr/text-on-quest-3/">
+  <meta property="og:image" content="https://zackcubed.github.io/pocketwave-vr/assets/pocketwave-preview.png">
+  <meta property="og:image:alt" content="PocketWave VR logo — texts and media previews in VR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://zackcubed.github.io/pocketwave-vr/assets/pocketwave-preview.png">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/section-nav.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://zackcubed.github.io/pocketwave-vr/text-on-quest-3/#article",
+        "headline": "How to text on Quest 3",
+        "description": "Quest phone notifications were discontinued in v60. The real options for reading and replying to phone texts in Quest 3: passthrough, Meta's own apps, and Bluetooth texting apps explained plainly.",
+        "url": "https://zackcubed.github.io/pocketwave-vr/text-on-quest-3/",
+        "image": "https://zackcubed.github.io/pocketwave-vr/assets/pocketwave-preview.png",
+        "datePublished": "2026-12-12",
+        "dateModified": "2026-12-12",
+        "author": {"@type": "Organization", "name": "A OneMan Production Studio"},
+        "publisher": {"@type": "Organization", "name": "A OneMan Production Studio"},
+        "about": {"@id": "https://zackcubed.github.io/pocketwave-vr/#app"}
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://zackcubed.github.io/pocketwave-vr/text-on-quest-3/#faq",
+        "mainEntity": [
+          {"@type": "Question", "name": "Can you text on Quest 3?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but not with a built-in Meta feature. Quest phone notifications were discontinued in the v60 update in December 2023, and Quest has no built-in way to read or reply to your phone's text messages. Your options are passthrough (look at your real phone), Meta's own messaging apps (WhatsApp, Messenger, Instagram — not your phone's SMS or iMessage conversations), or a third-party Bluetooth texting app such as PocketWave VR."}},
+          {"@type": "Question", "name": "Why did Quest phone notifications stop working?", "acceptedAnswer": {"@type": "Answer", "text": "Meta discontinued the phone notification feature in Quest build v60, rolled out from December 4, 2023. The v60 release notes state that the feature allowing you to receive notifications from your mobile phone on your headset would be discontinued. It is not a setting you can turn back on."}},
+          {"@type": "Question", "name": "Can I see iPhone texts in Quest 3?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with a Bluetooth texting app. PocketWave VR pairs with a nearby iPhone over Bluetooth and shows your text conversations in the headset. PocketWave VR Early Access ($9.99 on itch.io) has been tested with Quest 3 and iPhone for reading messages, replying with the Quest keyboard or dictation, notifications, and quick replies while the iPhone stays locked, with optional photo, GIF, and video previews through an Apple Shortcut."}},
+          {"@type": "Question", "name": "Can I text from Quest 3 with an Android phone?", "acceptedAnswer": {"@type": "Answer", "text": "Not reliably yet. PocketWave VR is being developed for both iOS and Android phones, but Android use still needs verification; Android owners are prioritized for beta invitations. For Android today, passthrough or taking the headset off remains the dependable option."}},
+          {"@type": "Question", "name": "Can I make phone calls from Quest 3?", "acceptedAnswer": {"@type": "Answer", "text": "Not through PocketWave. PocketWave VR Early Access does not include calling. Meta's own apps such as WhatsApp and Messenger can make internet calls to their own contacts, but neither app places calls on your phone number."}}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container nav">
+    <a class="wordmark" href="../" aria-label="PocketWave VR home">PocketWave<span aria-hidden="true">.</span></a>
+    <nav class="nav-links" aria-label="Main navigation"><a href="../">Home</a><a href="../beta/">Beta testing</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a></nav>
+  </div></header>
+
+  <main class="container" id="main"><section class="page-intro section">
+  <p class="eyebrow">Guide · Quest 3 messaging</p>
+  <h1>How to text<br><span class="gradient-text">on Quest 3.</span></h1>
+  <p class="lead">Short answer: Quest has no built-in way to read or reply to your phone's texts. Meta discontinued phone notifications in the v60 update, so your real options are passthrough, Meta's own messaging apps, or a Bluetooth texting app. This guide explains them plainly — including where our own app falls short.</p>
+  <p class="fine-print">Published by A OneMan Production Studio, the maker of PocketWave VR.</p>
+</section>
+
+<div class="support-layout section">
+  <aside class="on-page" aria-label="On this page">
+    <p class="eyebrow">On this page</p>
+    <a href="#what-changed">What changed in v60</a>
+    <a href="#your-options">Your options</a>
+    <a href="#comparison">What PocketWave does</a>
+    <a href="#setup">How setup works</a>
+    <a href="#limits">Honest limits</a>
+    <a href="#faq">FAQ</a>
+  </aside>
+  <div class="support-content">
+    <section id="what-changed" class="content-section">
+      <h2>What changed: Quest phone notifications were discontinued</h2>
+      <p>If you remember seeing phone notifications in your headset, you are not misremembering. Quest used to mirror notifications from a paired iPhone or Android phone. Meta removed that feature in <strong>build v60</strong>, rolled out from December 4, 2023. The <a href="https://communityforums.atmeta.com/announcements-11/meta-quest-build-v60-release-notes-135249">v60 release notes</a> say it plainly: "The phone notification feature, which allows you to receive notifications from your mobile phone on your headset, will be discontinued."</p>
+      <p>There is no setting that brings it back. Since v60, a text arriving while you are in VR means one of three things: you ignore it, you look at your real phone through passthrough (or take the headset off), or you use an app that reconnects the headset to your phone's messages over Bluetooth.</p>
+    </section>
+
+    <section id="your-options" class="content-section">
+      <h2>Your options for texting in Quest 3</h2>
+      <h3>1. Passthrough — free, but you leave VR</h3>
+      <p>Quest 3's color passthrough is clear enough to read a phone screen, and it costs nothing. The trade-off is the interruption itself: you stop what you are doing, find your phone, unlock it, and read and reply on the phone. Fine for the occasional text; painful mid-game or mid-workout.</p>
+      <h3>2. Meta's own apps — WhatsApp, Messenger, Instagram</h3>
+      <p>Meta's messaging apps run natively on Quest, so their messages and calls work in-headset. The limit is scope: they only cover Meta's own services. They do not show your phone's SMS or iMessage conversations, so the text thread with your family group chat on iMessage stays on your phone.</p>
+      <h3>3. Bluetooth texting apps — your actual phone texts, in-headset</h3>
+      <p>Third-party apps pair the Quest directly with a nearby phone over Bluetooth and mirror its text conversations into a headset window, where you can read and reply with the Quest keyboard or dictation while the phone stays locked in your pocket. PocketWave VR is our app in this category: it is iPhone-tested today, with Android verification still in progress, and it does not place phone calls in this release.</p>
+    </section>
+
+    <section id="comparison" class="content-section">
+      <h2>What PocketWave VR does</h2>
+      <p>PocketWave pairs with a nearby iPhone over Bluetooth, needs no PC or Mac relay, and lets you read and reply to texts without taking the headset off. What is in Early Access today:</p>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Texts in-headset — $9.99 Early Access</h3>
+          <p>Sold on itch.io (the SideQuest listing links there); the Meta Store version is under review, so it is not yet buyable in-headset. Tested on Quest 3 with iPhone: conversations, keyboard and dictation replies, background notifications, and Quick Reply while the phone stays locked.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Media previews and GIFs</h3>
+          <p>An optional Apple Shortcut adds incoming photo, GIF, and video previews in notifications and Quick Reply, and a built-in GIF picker lets you send GIFs. Texting works without the Shortcut; it is only for media.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Reconnects on its own</h3>
+          <p>Once paired, PocketWave reconnects after sleep and reboot, so putting the headset back on brings your messages back without re-pairing. Android is a development goal but still needs verification, and calling is not included in this release.</p>
+        </article>
+      </div>
+      <p class="fine-print">Prices are USD; store pricing may vary by region.</p>
+    </section>
+
+    <section id="setup" class="content-section">
+      <h2>How PocketWave setup works</h2>
+      <ol class="setup-steps">
+        <li><div><h3>Pair your devices</h3><p>Pair the iPhone in your Quest's Bluetooth settings.</p></div></li>
+        <li><div><h3>Allow sharing</h3><p>On iPhone, open Settings → Bluetooth → the information button beside your Quest, and enable message notifications. Contact sharing is optional.</p></div></li>
+        <li><div><h3>Connect PocketWave</h3><p>Select your paired iPhone in PocketWave and choose Connect. After initial pairing, the iPhone can stay locked.</p></div></li>
+        <li><div><h3>Optional: media previews</h3><p>Set up the optional Apple Shortcut once to see photo, GIF, and video previews in notifications and Quick Reply. Texting works without it.</p></div></li>
+      </ol>
+      <p>Full walkthrough and connection help are on the <a href="../support/">support page</a>.</p>
+      <div class="actions">
+        <a class="button primary" href="https://zackcubed.itch.io/pocketwave-vr-texts-and-calls">Get PocketWave on itch.io — $9.99 <span aria-hidden="true">↗</span></a>
+        <a class="button secondary" href="../beta/">Join the beta instead</a>
+      </div>
+    </section>
+
+    <section id="limits" class="content-section">
+      <h2>Honest limits</h2>
+      <ul>
+        <li><strong>No calling.</strong> PocketWave Early Access is texting only. Native calling is a future goal only if a supported, licensed platform route becomes available; it is not promised.</li>
+        <li><strong>Android unverified.</strong> PocketWave is being developed for iOS and Android phones, but testing so far has been on iPhone. Android owners are prioritized for beta invitations so this can change.</li>
+        <li><strong>History depends on your phone.</strong> Available message history is limited to what the iPhone exposes over Bluetooth; a complete phone archive is not provided.</li>
+        <li><strong>Meta Store version under review.</strong> Today, purchase and download are through itch.io; the SideQuest listing links there.</li>
+        <li><strong>Bluetooth range applies.</strong> PocketWave connects directly to a nearby phone; the phone needs to stay in Bluetooth range.</li>
+      </ul>
+    </section>
+
+    <section id="faq" class="content-section">
+      <h2>FAQ</h2>
+      <details open>
+        <summary>Can you text on Quest 3?</summary>
+        <p>Yes, but not with a built-in Meta feature. Quest phone notifications were discontinued in the v60 update in December 2023, and Quest has no built-in way to read or reply to your phone's text messages. Your options are passthrough (look at your real phone), Meta's own messaging apps (WhatsApp, Messenger, Instagram — not your phone's SMS or iMessage conversations), or a third-party Bluetooth texting app such as PocketWave VR.</p>
+      </details>
+      <details>
+        <summary>Why did Quest phone notifications stop working?</summary>
+        <p>Meta discontinued the phone notification feature in Quest build v60, rolled out from December 4, 2023. The v60 release notes state that the feature allowing you to receive notifications from your mobile phone on your headset would be discontinued. It is not a setting you can turn back on.</p>
+      </details>
+      <details>
+        <summary>Can I see iPhone texts in Quest 3?</summary>
+        <p>Yes, with a Bluetooth texting app. PocketWave VR pairs with a nearby iPhone over Bluetooth and shows your text conversations in the headset. PocketWave VR Early Access ($9.99 on itch.io) has been tested with Quest 3 and iPhone for reading messages, replying with the Quest keyboard or dictation, notifications, and quick replies while the iPhone stays locked, with optional photo, GIF, and video previews through an Apple Shortcut.</p>
+      </details>
+      <details>
+        <summary>Can I text from Quest 3 with an Android phone?</summary>
+        <p>Not reliably yet. PocketWave VR is being developed for both iOS and Android phones, but Android use still needs verification; Android owners are prioritized for beta invitations. For Android today, passthrough or taking the headset off remains the dependable option.</p>
+      </details>
+      <details>
+        <summary>Can I make phone calls from Quest 3?</summary>
+        <p>Not through PocketWave. PocketWave VR Early Access does not include calling. Meta's own apps such as WhatsApp and Messenger can make internet calls to their own contacts, but neither app places calls on your phone number.</p>
+      </details>
+    </section>
+  </div>
+</div>
+</main>
+  <footer class="site-footer"><div class="container">
+    <div class="footer-row"><p>© 2026 A OneMan Production Studio</p>
+      <nav class="footer-links" aria-label="Footer navigation"><a href="../support/">Support</a><a href="../privacy/">Privacy policy</a></nav></div>
+    <p class="trademark-note">PocketWave is independently developed. Meta Quest, iPhone, and CarPlay are trademarks of their respective owners. This project is not affiliated with or endorsed by Meta or Apple.</p>
+  </div></footer>
+</body>
+</html>
